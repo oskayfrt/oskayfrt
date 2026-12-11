@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio/hero-obsidian.svg" width="100%" alt="Fırat Oskay — Computer Engineering Student" />
+<img src="assets/portfolio/hero-obsidian-matrix.svg" width="100%" alt="Fırat Oskay — Computer Engineering Student" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-25351e?style=flat-square&logo=linkedin&logoColor=B5FF40)](https://www.linkedin.com/in/f%C4%B1rat-oskay-66bb9329a/)
 [![GitHub](https://img.shields.io/badge/GitHub-oskayfrt-25351e?style=flat-square&logo=github)](https://github.com/oskayfrt)
