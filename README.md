@@ -58,13 +58,13 @@ Computer Engineering student at İnönü University, interested in artificial in
 ## 04 // GITHUB ACTIVITY
 
 <div align="center">
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oskayfrt&amp;theme=github_dark" alt="GitHub overview" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oskayfrt&amp;theme=github_dark" alt="GitHub stats" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oskayfrt&amp;theme=github_dark" alt="Languages" />
+<img width="100%" src="https://raw.githubusercontent.com/oskayfrt/oskayfrt/output/profile-details-obsidian.svg" alt="GitHub overview" />
+<img width="48%" src="https://raw.githubusercontent.com/oskayfrt/oskayfrt/output/stats-obsidian.svg" alt="GitHub stats" />
+<img width="48%" src="https://raw.githubusercontent.com/oskayfrt/oskayfrt/output/repos-per-language-obsidian.svg" alt="Languages" />
 
-<img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/oskayfrt/oskayfrt/output/github-contribution-grid-snake-dark.svg" />
+<img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/oskayfrt/oskayfrt/output/github-contribution-grid-snake-dark.svg?v=obsidian2" />
 
-<img width="100%" alt="Pac-Man contribution animation" src="https://raw.githubusercontent.com/oskayfrt/oskayfrt/output/pacman-contribution-graph-dark.svg" />
+<img width="100%" alt="Pac-Man contribution animation" src="https://raw.githubusercontent.com/oskayfrt/oskayfrt/output/pacman-contribution-graph-dark.svg?v=obsidian2" />
 
 </div>
 

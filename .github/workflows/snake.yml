@@ -8,6 +8,7 @@ on:
     paths:
       - ".github/workflows/snake.yml"
       - "scripts/recolor_animations.py"
+      - "scripts/recolor_stats.py"
 
 permissions:
   contents: write
@@ -68,6 +69,9 @@ jobs:
 
       - name: Apply portfolio palette to Pac-Man
         run: python3 scripts/recolor_animations.py
+
+      - name: Generate matching statistics cards
+        run: python3 scripts/recolor_stats.py
 
       - name: Publish Animations
         uses: crazy-max/ghaction-github-pages@v4
