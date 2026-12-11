@@ -73,6 +73,11 @@ jobs:
       - name: Generate matching statistics cards
         run: python3 scripts/recolor_stats.py
 
+      - name: Publish versioned Obsidian animation names
+        run: |
+          cp dist/github-contribution-grid-snake-dark.svg dist/snake-obsidian-neon.svg
+          cp dist/pacman-contribution-graph-dark.svg dist/pacman-obsidian-neon.svg
+
       - name: Publish Animations
         uses: crazy-max/ghaction-github-pages@v4
         with:
