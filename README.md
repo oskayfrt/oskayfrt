@@ -12,7 +12,21 @@
 
 Computer Engineering student at İnönü University, interested in artificial intelligence, medical imaging, computer vision and backend development. I enjoy turning ideas into practical software and building a strong foundation in data structures and algorithms.
 
-## 02 / Selected work
+## 02 / Flagship projects
+
+<div align="center">
+
+<a href="https://github.com/oskayfrt/KriptoKasa"><img src="assets/portfolio/KriptoKasa.svg" width="48%" alt="CryptoVault — full-stack crypto trading simulator" /></a>
+<a href="https://github.com/oskayfrt/VoltWise"><img src="assets/portfolio/VoltWise.svg" width="48%" alt="VoltWise — smart home energy platform" /></a>
+
+</div>
+
+| Project | Engineering highlights |
+| --- | --- |
+| [CryptoVault](https://github.com/oskayfrt/KriptoKasa) | Simulated trades, market APIs, AI insights, Redis sessions, PostgreSQL, Docker Compose |
+| [VoltWise](https://github.com/oskayfrt/VoltWise) | Simulated energy telemetry, Kafka event streams, interactive 3D home, budget tracking, modular Spring Boot backend |
+
+### More projects
 
 <div align="center">
 
@@ -22,11 +36,15 @@ Computer Engineering student at İnönü University, interested in artificial in
 <a href="https://github.com/oskayfrt/i2i-Academy-ComputerVision-OskayFirat"><img src="assets/portfolio/i2i-Academy-ComputerVision-OskayFirat.svg" width="48%" alt="Computer Vision" /></a>
 <a href="https://github.com/oskayfrt/omdb-project"><img src="assets/portfolio/omdb-project.svg" width="48%" alt="OMDb Movie Search" /></a>
 
-<a href="https://github.com/oskayfrt/i2i-Academy-SpringBoot-OskayFirat"><img src="assets/portfolio/i2i-Academy-SpringBoot-OskayFirat.svg" width="48%" alt="Spring Boot" /></a>
-<a href="https://github.com/oskayfrt/i2i-Academy-AppliedDataScience-OskayFirat"><img src="assets/portfolio/i2i-Academy-AppliedDataScience-OskayFirat.svg" width="48%" alt="Applied Data Science" /></a>
-
-
 </div>
+
+<details>
+<summary>Academy exercises & technical practice</summary>
+
+- [Spring Boot](https://github.com/oskayfrt/i2i-Academy-SpringBoot-OskayFirat)
+- [Applied Data Science](https://github.com/oskayfrt/i2i-Academy-AppliedDataScience-OskayFirat)
+
+</details>
 
 ## Experience & education
 
