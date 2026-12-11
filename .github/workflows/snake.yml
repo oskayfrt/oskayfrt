@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - ".github/workflows/snake.yml"
+      - "scripts/recolor_animations.py"
 
 permissions:
   contents: write
@@ -29,8 +30,8 @@ jobs:
         with:
           github_user_name: oskayfrt
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%2365e8d9&color_dots=%23122337,%2319444d,%23237b7d,%2336b5ac,%2365e8d9
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%2365e8d9&color_dots=%23122337,%2319444d,%23237b7d,%2336b5ac,%2365e8d9
 
       - name: Generate Pac-Man
         uses: abozanona/pacman-contribution-graph@main
@@ -64,6 +65,9 @@ jobs:
           done
           echo "All four SVG animations are present:"
           ls -lh dist/*.svg
+
+      - name: Apply portfolio palette to Pac-Man
+        run: python3 scripts/recolor_animations.py
 
       - name: Publish Animations
         uses: crazy-max/ghaction-github-pages@v4
